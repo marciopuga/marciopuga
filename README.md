@@ -1,8 +1,8 @@
 **Marcio Puga**
 
-Creative technologist. I use engineering to make films, games and instruments.
+Using engineering practices for creative purposes. Currently @canva
 
-Principal Creative Technologist at Canva, building tools that empower designers to prototype with AI. Made [`cog`](https://github.com/marciopuga/cog) — a plain-text cognitive architecture for exploring how AI agents remember, reflect, and evolve.
+Creative Technologist at Canva, building tools that empower designers to prototype with AI. Made [`cog`](https://github.com/marciopuga/cog) — a plain-text cognitive architecture for exploring how AI agents remember, reflect, and evolve.
 
 Father of five. Thinks best by building.
 
